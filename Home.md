@@ -6,14 +6,10 @@ Another awesome platform to create your own modular web based PHP applications
 
 ### Install PuzzleOS
 
-Download repository ini dan masukkan ke dalam / (root directory), lalu buka / pada browser. Ikuti petunjuk yang tertera pada form installer. Untuk pengaturan database, buat terlebih dahulu database yang akan digunakan sebelum mengisi form installer.
+Download this repository and put them in root directory, then open your site on a browser. Follow the installation wizard. To set up database, you have to first create a database that will be used by PuzzleOS, then fill the installer form accordingly.
 
 ### Basics
 
-Terdapat dua folder utama yang perlu diperhatikan saat menggunakan PuzzleOS: _application_ dan _template_. Folder _application_ berisi semua aplikasi yang dapat dijalankan oleh PuzzleOS. Folder _template_ berisi semua template yang dapat digunakan oleh aplikasi (dalam folder _application_) PuzzleOS. Untuk informasi lebih lengkap tentang cara membuat aplikasi dan template PuzzleOS, silahkan buka **Basics: Aplikasi** dan **Basics: Template**. Selain itu, Anda bisa menggunakan aplikasi dan template dari luar -- cukup masukkan dalam folder *application* dan *template*.
+There are two main directories that you will often be using on PuzzleOS: _application_ and _template_. _application_ directory contains all applications that can be executed by PuzzleOS. _template_ directory contains all templates available for applications view in PuzzleOS. For more information about applications and templates in PuzzleOS, visit **Basics: Applications** dan **Basics: Templates**. The beauty of using PuzzleOS is that it's modular -- you can put any combinations of apps and templates that you make or from third parties -- like puzzles -- and run them on your site
 
-
-
-
-
-(dokumentasi ini belum lengkap)
+(this documentation is not complete and open for contribution)
