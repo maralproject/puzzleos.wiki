@@ -46,6 +46,36 @@ Database operation
 
    Return value: **array**
 
+8. `Database::deleteRow($table, $findByCol, $findByVal)` *$table*: **string** table name, *$findByCol*: **string** column name, *$findByVal*: **string** column value
+
+   Delete a record from database
+
+   Return value: **bool**
+
+9. `Database::deleteRowArg($table, $arg, ...$param)` *$table*: **string** table name, *$arg*: **string** MySQL query, *$param*: **string** MySQL query parameters
+
+   Delete a record with custom query
+
+   Return value: **bool**
+
+10. `Database::dropTable($table)` *$table*: **string** table name
+
+   Drop table from database. NOTE: this action cannot be undone
+
+   Return value: **bool**
+
+11. `Database::escapeStr($string)` *$string*: **string** query
+
+    Escape string for database query
+
+    Return value: **string** escaped query
+
+12. `Database::exec($query, ...$param)` *$query*: **string** MySQL query, *$param*: **string** query parameters
+
+    Execute a query
+
+    Return value: query object
+
 ## DatabaseRowInput (database.php)
 
 An object for row input.
