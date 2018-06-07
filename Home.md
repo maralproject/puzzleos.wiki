@@ -4,6 +4,14 @@ Another awesome platform to create your own modular web based PHP applications
 
 ## Getting started
 
+### Requirements
+1. ZipArchive
+2. MySQLi Engine
+3. MIME Parser
+4. Locale Processor
+5. Parse INI Files
+6. PHP JPEG GD Support
+
 ### Install PuzzleOS
 
 Download this repository and put them in root directory, then open your site on a browser. Follow the installation wizard. To set up database, you have to first create a database that will be used by PuzzleOS, then fill the installer form accordingly.
