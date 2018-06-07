@@ -60,9 +60,9 @@ Database operation
 
 10. `Database::dropTable($table)` *$table*: **string** table name
 
-   Drop table from database. NOTE: this action cannot be undone
+    Drop table from database. NOTE: this action cannot be undone
 
-   Return value: **bool**
+    Return value: **bool**
 
 11. `Database::escapeStr($string)` *$string*: **string** query
 
