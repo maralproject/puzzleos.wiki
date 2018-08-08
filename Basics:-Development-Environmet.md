@@ -40,10 +40,10 @@ applications/phpmailer
 applications/search_box
 applications/accounts
 applications/tinymce
-bootstrap/*
-configs/*
-public/*
-storage/*
+bootstrap
+configs
+public
+storage
 templates/blank
 templates/niceadmin
 templates/system
