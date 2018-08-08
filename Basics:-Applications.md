@@ -109,33 +109,3 @@ File ini berisi konfigurasi bahasa.
 
 
 (dokumentasi ini belum lengkap)
-
-# Using git inside PuzzleOS folder
-
-Sometimes, developing apps or templates for PuzzleOS using git require a separated folder for the app's git directory and the development environment directory (in this case, webserver rootdir), and you have to use a merger program to make sure that your app folder on the webserver and your git directory in sync.
-
-To make app development easier, you can put git directory right on your webserver by adding this `.gitignore` to make sure  that PuzzleOS stuff doesn't get committed to your git.
-
-```
-applications/accounts
-applications/admin
-applications/ajax_img
-applications/bootstrap
-applications/fa
-applications/menus
-applications/pg_control
-applications/phpmailer
-applications/search_box
-applications/accounts
-applications/tinymce
-bootstrap/*
-configs/*
-public/*
-storage/*
-templates/blank
-templates/niceadmin
-templates/system
-*.log
-puzzleos
-*.sample
-```
