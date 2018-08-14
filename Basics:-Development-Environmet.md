@@ -49,6 +49,7 @@ templates/niceadmin
 templates/system
 *.log
 puzzleos
+puzzleworker
 *.sample
 *.md
 LICENSE
