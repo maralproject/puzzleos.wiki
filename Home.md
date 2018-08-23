@@ -20,7 +20,7 @@ Download this repository and put them in root directory, then open your site on 
 
 There are two main directories that you will often be using on PuzzleOS: _application_ and _template_. _application_ directory contains all applications that can be executed by PuzzleOS. _template_ directory contains all templates available for applications view in PuzzleOS. For more information about applications and templates in PuzzleOS, visit **Basics: Applications** dan **Basics: Templates**. The beauty of using PuzzleOS is that it's modular -- you can put any combinations of apps and templates that you make or from third parties -- like puzzles -- and run them on your site
 
-### Production Deployment
+## Production Deployment
 You need to install `PHP7`, `MySQL`, and `Apache2`. For PHP modules, follow instruction in the instruction at installation page. 
 
 #### For Apache
