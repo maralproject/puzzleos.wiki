@@ -40,7 +40,16 @@ define("__POSDKIM",1);
 ?>
 ```
 
-5. Enjoy! You have your own bulk mail sender!
+5. Setting `DMARC`
+   
+    DMARC is another `TXT` record that show how to handle failed `DKIM` or `SPF`. To get started, you **MUST** have access to your domain.
+
+    Generate your own `DMARC` by using [this tool](https://www.unlocktheinbox.com/dmarcwizard/).
+
+6. Enjoy! You have your own bulk mail sender!
+    **Keep in mind**, you **MUST** keep your IP reputation good. How? By not sending massive email perday. Try to start sending max. 5 emails per day to any user in **gmail.com** or **yahoo.com**, and make sure their user move your mail as **NOT SPAM**.
+
+    Or, you can create like 10 accounts on **gmail.com**/**yahoo.com**, or ask your friend to receive your emails per day, and move your email as **NOT SPAM**. Do this in about a month, and you can get a reputable IP.
 
 ## Writing Applications
 (Coming soon, open for public)
