@@ -27,7 +27,7 @@ In this section, we will setup your server to send email. (Yes! Your server will
 
     Next, you **must** add another `TXT` record on your domain  `mail._domain.yourdomain.com.       59  IN  TXT   "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADC..."`. Follow instruction from PHP console.
 
-    Last, to make sure PuzzleOS insert DKIM on every mail that is sent, write this code below before sending email creating `Mailer` instance, or to make it convenience, you can write `Application` that have service to run code above in PuzzleOS.
+    Last, to make sure PuzzleOS insert DKIM on every mail that is sent, write this code below before creating `Mailer` instance, or to make it convenience, you can write `Application` that have service to run code above in PuzzleOS.
 ```php
 <?php
 /* Defining the DKIM Setting */
